@@ -54,7 +54,7 @@ function renderList(mode) {
 
         // LEFT: Title text
         const titleText = document.createElement("span");
-        titleText.textContent = entry.Title || "Untitled";
+        titleText.innerHTML = entry.Title || "Untitled";
 
         // RIGHT: Date
         const dateValue = getDisplayDate(entry);
