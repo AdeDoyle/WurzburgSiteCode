@@ -608,9 +608,9 @@
                             ],
                             [
                                 "nach",
-                                "PRON",
-                                "nech",
-                                "Case=Acc|Gender=Fem|Number=Sing|PronType=Ind"
+                                "DET",
+                                "nach",
+                                null
                             ],
                             [
                                 "diclith",
@@ -10628,7 +10628,7 @@
                             "f: cf. alled friss fadesin, Wb. 6c, 18: al-led fri-spirut (the spiritual side, as regards the spirit), Wb. 8b, 16. allethe rissan ingraim Ml. 30b 2"
                         ],
                         "newNotes": null,
-                        "glossTrans": "i.e. it abides not, i.e. as regards Abraham<sup>f</sup>",
+                        "glossTrans": "i.e. it abides not, i.e. as regards Abraham<sup>f</sup>.",
                         "newTrans": null
                     },
                     {
@@ -24878,7 +24878,7 @@
                             "f: see 1 Pet. i. 21"
                         ],
                         "newNotes": null,
-                        "glossTrans": "first-born (is) He of the faithful in resurrection and in the reception of glory<sup>f</sup>",
+                        "glossTrans": "first-born (is) He of the faithful in resurrection and in the reception of glory<sup>f</sup>.",
                         "newTrans": null
                     },
                     {
@@ -52704,7 +52704,7 @@
                             "h: A translation of the proper name Tertius, Rom. xvi. 22, or a misunderstanding of Tertius as tertius; for the construction cf. Celt. Zeitschr. II. 379"
                         ],
                         "newNotes": null,
-                        "glossTrans": "the whole congregation <em>sanctorum</em> on earth: that is, the universe of the men he has mentioned (<em>v</em>. 21) and the unity of the church, that is two, and he himself as the third<sup>h</sup>",
+                        "glossTrans": "the whole congregation <em>sanctorum</em> on earth: that is, the universe of the men he has mentioned (<em>v</em>. 21) and the unity of the church, that is two, and he himself as the third<sup>h</sup>.",
                         "newTrans": null
                     },
                     {
@@ -56001,9 +56001,9 @@
                             ],
                             [
                                 "nach",
-                                "PRON",
-                                "nech",
-                                "Case=Nom|Gender=Masc|Number=Sing|PronType=Ind"
+                                "DET",
+                                "nach",
+                                null
                             ],
                             [
                                 "aile",
@@ -58094,7 +58094,7 @@
                         "glossFNs": ".i. níp and nob irpaid .i. <em>in philosophia</em>",
                         "footnotes": null,
                         "newNotes": null,
-                        "glossTrans": "i.e. not therein shall ye trust, i.e. <em>in philosophia.</em>",
+                        "glossTrans": "i.e. not therein shall ye trust, i.e. <em>in philosophia</em>.",
                         "newTrans": null
                     },
                     {
@@ -80911,7 +80911,7 @@
                             "f: Acts xvii. 23"
                         ],
                         "newNotes": null,
-                        "glossTrans": "i.e. as he has brought testimonies from the altars of the idols to manifest the hidden God<sup>f</sup>",
+                        "glossTrans": "i.e. as he has brought testimonies from the altars of the idols to manifest the hidden God<sup>f</sup>.",
                         "newTrans": null
                     }
                 ]
@@ -98819,7 +98819,7 @@
                         "glossFNs": ".i. mabeith nech and tra labrathar ilbélre nabad lia diis nothriur dano",
                         "footnotes": null,
                         "newNotes": null,
-                        "glossTrans": "i.e. if there be any one, then, who speaks many languages, let it not be more than two or three persons then,",
+                        "glossTrans": "i.e. if there be any one, then, who speaks many languages, let it not be more than two or three persons then.",
                         "newTrans": null
                     },
                     {
@@ -102255,7 +102255,7 @@
                             "c: lit. servivit, has served"
                         ],
                         "newNotes": null,
-                        "glossTrans": "i.e. not void has been his service<sup>c</sup>,",
+                        "glossTrans": "i.e. not void has been his service<sup>c</sup>.",
                         "newTrans": null
                     },
                     {
@@ -123201,7 +123201,7 @@
                         "glossFNs": ".i. ipridchither <em>gloria christi</em>",
                         "footnotes": null,
                         "newNotes": null,
-                        "glossTrans": "i.e. in which <em>gloria Christi</em> is preached",
+                        "glossTrans": "i.e. in which <em>gloria Christi</em> is preached.",
                         "newTrans": null
                     },
                     {
@@ -132014,7 +132014,7 @@
                             "d: literally: good are His merits as to you"
                         ],
                         "newNotes": null,
-                        "glossTrans": "i.e. it is right that ye should give somewhat to His (Christ’s) household, He deserves well of you<sup>d</sup>",
+                        "glossTrans": "i.e. it is right that ye should give somewhat to His (Christ’s) household, He deserves well of you<sup>d</sup>.",
                         "newTrans": null
                     },
                     {
@@ -187053,7 +187053,7 @@
                             ],
                             [
                                 "na",
-                                "PART",
+                                "ADV",
                                 "ná",
                                 null
                             ],
@@ -205704,10 +205704,16 @@
                                 null
                             ],
                             [
-                                "són.",
+                                "són",
                                 "PRON",
                                 "side",
                                 "Case=Acc|Gender=Neut|Number=Sing|PronType=Ana"
+                            ],
+                            [
+                                ".",
+                                "PUNCT",
+                                ".",
+                                null
                             ],
                             [
                                 "Aliter",
@@ -211705,7 +211711,7 @@
                         "glossFNs": ".i. ↄfestar cách dofoirbthetu ↄrogba cách desimrecht díit",
                         "footnotes": null,
                         "newNotes": null,
-                        "glossTrans": "i.e. so that every one may know thy perfection, so that eyery one may take example from thee",
+                        "glossTrans": "i.e. so that every one may know thy perfection, so that eyery one may take example from thee.",
                         "newTrans": null
                     },
                     {
@@ -220703,9 +220709,15 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "iflaithemnacht",
-                                "<unknown>",
-                                "<unknown>",
+                                "i",
+                                "ADP",
+                                "i",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "flaithemnacht",
+                                "NOUN",
+                                "flaithemnacht",
                                 null
                             ]
                         ],
@@ -220735,21 +220747,33 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "hifírad",
-                                "<unknown>",
-                                "<unknown>",
+                                "hi",
+                                "ADP",
+                                "i",
+                                "AdpType=Prep|Definite=Def"
+                            ],
+                            [
+                                "fírad",
+                                "NOUN",
+                                "fírad",
                                 null
                             ],
                             [
                                 "neich",
-                                "<unknown>",
-                                "<unknown>",
+                                "PRON",
+                                "ní",
+                                "Case=Gen|Number=Sing|PronType=Ind"
+                            ],
+                            [
+                                "do",
+                                "PART",
+                                "do",
                                 null
                             ],
                             [
-                                "dorairngert",
-                                "<unknown>",
-                                "<unknown>",
+                                "rairngert",
+                                "VERB",
+                                "doairngir",
                                 null
                             ],
                             [
@@ -220760,26 +220784,32 @@
                             ],
                             [
                                 "dígal",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "dígal",
                                 null
                             ],
                             [
                                 "fornn",
-                                "<unknown>",
-                                "<unknown>",
+                                "ADP",
+                                "for",
+                                "AdpType=Prep|Definite=Ind|Number=Plur|Person=1|PronType=Prs"
+                            ],
+                            [
+                                "ma",
+                                "SCONJ",
+                                "má",
                                 null
                             ],
                             [
-                                "mani",
-                                "<unknown>",
-                                "<unknown>",
+                                "ni",
+                                "PART",
+                                "ní",
                                 null
                             ],
                             [
                                 "cretem",
-                                "<unknown>",
-                                "<unknown>",
+                                "VERB",
+                                "creitid",
                                 null
                             ]
                         ],
@@ -220812,20 +220842,38 @@
                             ],
                             [
                                 "dul",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "dul",
                                 null
                             ],
                             [
-                                "nifír",
-                                "<unknown>",
-                                "<unknown>",
+                                "ni",
+                                "AUX",
+                                "is",
                                 null
                             ],
                             [
-                                "andurairngert",
-                                "<unknown>",
-                                "<unknown>",
+                                "fír",
+                                "ADJ",
+                                "fír",
+                                null
+                            ],
+                            [
+                                "a",
+                                "PART",
+                                "a",
+                                null
+                            ],
+                            [
+                                "ndu",
+                                "PART",
+                                "do",
+                                null
+                            ],
+                            [
+                                "rairngert",
+                                "VERB",
+                                "doairngir",
                                 null
                             ]
                         ],
@@ -220858,8 +220906,8 @@
                             ],
                             [
                                 "uerba",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -220958,14 +221006,20 @@
                             ],
                             [
                                 "imbresna",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "imbressan",
                                 null
                             ],
                             [
-                                "etcesti",
-                                "<unknown>",
-                                "<unknown>",
+                                "et",
+                                "<Latin CCONJ>",
+                                "et",
+                                "Foreign=Yes"
+                            ],
+                            [
+                                "cesti",
+                                "NOUN",
+                                "ceist",
                                 null
                             ]
                         ],
@@ -220995,15 +221049,27 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "nitorbe",
-                                "<unknown>",
-                                "<unknown>",
+                                "ni",
+                                "AUX",
+                                "is",
                                 null
                             ],
                             [
-                                "dobóu",
-                                "<unknown>",
-                                "<unknown>",
+                                "torbe",
+                                "NOUN",
+                                "torbae",
+                                null
+                            ],
+                            [
+                                "do",
+                                "ADP",
+                                "do",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "bóu",
+                                "NOUN",
+                                "bae",
                                 null
                             ]
                         ],
@@ -221033,22 +221099,34 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "ismaid",
-                                "<unknown>",
-                                "<unknown>",
+                                "is",
+                                "AUX",
+                                "is",
+                                null
+                            ],
+                            [
+                                "maid",
+                                "ADJ",
+                                "maith",
                                 null
                             ],
                             [
                                 "immurgu",
-                                "<unknown>",
-                                "<unknown>",
+                                "SCONJ",
+                                "immurgu",
                                 null
                             ],
                             [
-                                "dosuidiu",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "do",
+                                "ADP",
+                                "do",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "suidiu",
+                                "PRON",
+                                "suide",
+                                "Case=Dat|Gender=Neut|Number=Sing|PronType=Ana"
                             ]
                         ],
                         "newGloss": null,
@@ -221077,22 +221155,34 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "conarobat",
-                                "<unknown>",
-                                "<unknown>",
+                                "co",
+                                "SCONJ",
+                                "co",
+                                null
+                            ],
+                            [
+                                "na",
+                                "SCONJ",
+                                "ná",
+                                null
+                            ],
+                            [
+                                "robat",
+                                "VERB",
+                                "attá",
                                 null
                             ],
                             [
                                 "dualchi",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "dualaig",
                                 null
                             ],
                             [
                                 "lat",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "ADP",
+                                "la",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=2|PronType=Prs"
                             ]
                         ],
                         "newGloss": null,
@@ -221122,8 +221212,8 @@
                             ],
                             [
                                 "gnéthid",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "gnéthid",
                                 null
                             ]
                         ],
@@ -221153,21 +221243,45 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "naherassiget",
-                                "<unknown>",
-                                "<unknown>",
+                                "na",
+                                "ADV",
+                                "ná",
                                 null
                             ],
                             [
-                                "dogníme",
-                                "<unknown>",
-                                "<unknown>",
+                                "herassiget",
+                                "VERB",
+                                "érassigidir",
                                 null
                             ],
                             [
-                                "anasbere",
-                                "<unknown>",
-                                "<unknown>",
+                                "do",
+                                "PRON",
+                                "do",
+                                "Number=Sing|Person=2|Poss=Yes|PronType=Prs"
+                            ],
+                            [
+                                "gníme",
+                                "NOUN",
+                                "gním",
+                                null
+                            ],
+                            [
+                                "a",
+                                "PART",
+                                "a",
+                                null
+                            ],
+                            [
+                                "nas",
+                                "PART",
+                                "as",
+                                null
+                            ],
+                            [
+                                "bere",
+                                "VERB",
+                                "asbeir",
                                 null
                             ]
                         ],
@@ -221198,8 +221312,8 @@
                             ],
                             [
                                 "fellsube",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "fellsube",
                                 null
                             ],
                             [
@@ -221210,8 +221324,8 @@
                             ],
                             [
                                 "dialectic",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "dialectic",
                                 null
                             ]
                         ],
@@ -221241,21 +221355,27 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "nitáircet",
-                                "<unknown>",
-                                "<unknown>",
+                                "ni",
+                                "PART",
+                                "ní",
+                                null
+                            ],
+                            [
+                                "táircet",
+                                "VERB",
+                                "doáirci",
                                 null
                             ],
                             [
                                 "na",
-                                "<unknown>",
-                                "<unknown>",
+                                "DET",
+                                "nach",
                                 null
                             ],
                             [
                                 "aill",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "aile",
                                 null
                             ]
                         ],
@@ -221286,14 +221406,14 @@
                             ],
                             [
                                 "amal",
-                                "<unknown>",
-                                "<unknown>",
+                                "SCONJ",
+                                "amal",
                                 null
                             ],
                             [
                                 "tuthle",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "tuthle",
                                 null
                             ],
                             [
@@ -221304,188 +221424,194 @@
                             ],
                             [
                                 "ailsin",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "ailsiu",
                                 null
                             ],
                             [
-                                "Pelagius:",
-                                "<unknown>",
-                                "<unknown>",
+                                "Pelagius",
+                                "<Latin>",
+                                "",
+                                null
+                            ],
+                            [
+                                ":",
+                                "PUNCT",
+                                ":",
                                 null
                             ],
                             [
                                 "cancer",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "esse",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "dicitur",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "uulnus",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "quod",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "in",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "mammellís",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "feminarum",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "nascitur,",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "quibus",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "nissi",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "cito",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "sub[u]entum",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "fuerit",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "cum",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "ad",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "cór",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "uirus",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "serpendo",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "peruenerit",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "nullum",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "ulltra",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "remedium",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "est.",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "Ita",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "hereticorum",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "uitanda",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "sunt",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "eloquia",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -221517,39 +221643,63 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "ished",
-                                "<unknown>",
-                                "<unknown>",
+                                "is",
+                                "AUX",
+                                "is",
                                 null
                             ],
                             [
-                                "anesséirge",
-                                "<unknown>",
-                                "<unknown>",
+                                "hed",
+                                "PRON",
+                                "ed",
+                                "Gender=Neut|Number=Sing|Person=3|PronType=Prs"
+                            ],
+                            [
+                                "a",
+                                "DET",
+                                "a",
+                                null
+                            ],
+                            [
+                                "nesséirge",
+                                "NOUN",
+                                "esséirge",
                                 null
                             ],
                             [
                                 "leu",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "ADP",
+                                "la",
+                                "AdpType=Prep|Definite=Ind|Number=Plur|Person=3|PronType=Prs"
                             ],
                             [
                                 "maic",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "macc",
                                 null
                             ],
                             [
-                                "indegaid",
-                                "<unknown>",
-                                "<unknown>",
+                                "i",
+                                "ADP",
+                                "i",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "ndegaid",
+                                "NOUN",
+                                "degaid",
                                 null
                             ],
                             [
-                                "anathre",
-                                "<unknown>",
-                                "<unknown>",
+                                "a",
+                                "PRON",
+                                "a",
+                                "Number=Plur|Person=3|Poss=Yes|PronType=Prs"
+                            ],
+                            [
+                                "nathre",
+                                "NOUN",
+                                "athair",
                                 null
                             ],
                             [
@@ -221560,20 +221710,26 @@
                             ],
                             [
                                 "tuáth",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "túath",
                                 null
                             ],
                             [
                                 "dǽ",
-                                "<unknown>",
-                                "<unknown>",
+                                "PROPN",
+                                "día",
                                 null
                             ],
                             [
-                                "adóiri",
-                                "<unknown>",
-                                "<unknown>",
+                                "a",
+                                "ADP",
+                                "a",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "dóiri",
+                                "NOUN",
+                                "doíre",
                                 null
                             ]
                         ],
@@ -221605,15 +221761,27 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "nirochumscigthersón",
-                                "<unknown>",
-                                "<unknown>",
+                                "ni",
+                                "PART",
+                                "ní",
                                 null
                             ],
                             [
+                                "rochumscigther",
+                                "VERB",
+                                "conoscaigi",
+                                null
+                            ],
+                            [
+                                "són",
+                                "PRON",
+                                "side",
+                                "Case=Acc|Gender=Neut|Number=Sing|PronType=Ana"
+                            ],
+                            [
                                 "beos",
-                                "<unknown>",
-                                "<unknown>",
+                                "ADV",
+                                "beus",
                                 null
                             ]
                         ],
@@ -222455,8 +222623,8 @@
                             ],
                             [
                                 "diabuli",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -223775,7 +223943,7 @@
                         "glossFNs": ".i. uilc féssine",
                         "footnotes": null,
                         "newNotes": null,
-                        "glossTrans": "i.e. evil them selves",
+                        "glossTrans": "i.e. evil them selves.",
                         "newTrans": null
                     },
                     {
