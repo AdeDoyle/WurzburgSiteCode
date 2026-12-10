@@ -225461,27 +225461,45 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "ished",
-                                "<unknown>",
-                                "<unknown>",
+                                "is",
+                                "AUX",
+                                "is",
                                 null
                             ],
                             [
-                                "arthá",
-                                "<unknown>",
-                                "<unknown>",
+                                "hed",
+                                "PRON",
+                                "ed",
+                                "Gender=Neut|Number=Sing|Person=3|PronType=Prs"
+                            ],
+                            [
+                                "ar",
+                                "PART",
+                                "ar",
                                 null
                             ],
                             [
-                                "inso",
-                                "<unknown>",
-                                "<unknown>",
+                                "thá",
+                                "VERB",
+                                "artá",
+                                null
+                            ],
+                            [
+                                "in",
+                                "DET",
+                                "in",
+                                null
+                            ],
+                            [
+                                "so",
+                                "PART",
+                                "so",
                                 null
                             ],
                             [
                                 "buáid",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "búaid",
                                 null
                             ],
                             [
@@ -225492,32 +225510,38 @@
                             ],
                             [
                                 "indocbál",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "inducbál",
                                 null
                             ],
                             [
-                                "domsa",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "dom",
+                                "ADP",
+                                "do",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=1|PronType=Prs"
+                            ],
+                            [
+                                "sa",
+                                "PRON",
+                                "sa",
+                                "Number=Sing|Person=1|PronType=Emp"
                             ],
                             [
                                 "pro",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "meo",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "labore",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -225550,33 +225574,33 @@
                             ],
                             [
                                 "ni",
-                                "<unknown>",
-                                "<unknown>",
+                                "PART",
+                                "ní",
                                 null
                             ],
                             [
                                 "epil",
-                                "<unknown>",
-                                "<unknown>",
+                                "VERB",
+                                "atbaill",
                                 null
                             ],
                             [
                                 "fír",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "fír",
                                 null
                             ],
                             [
                                 "neich",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "PRON",
+                                "nech",
+                                "Case=Gen|Gender=Masc|Number=Sing|PronType=Ind"
                             ],
                             [
                                 "less",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "ADP",
+                                "la",
+                                "AdpType=Prep|Definite=Ind|Gender=Masc,Neut|Number=Sing|Person=3|PronType=Prs"
                             ]
                         ],
                         "newGloss": null,
@@ -225599,27 +225623,33 @@
                         "glossText": "fochelfatar <em>in bonís operibus</em>",
                         "glossTokens": [
                             [
-                                "fochelfatar",
-                                "<unknown>",
-                                "<unknown>",
+                                "fo",
+                                "PART",
+                                "fo",
+                                null
+                            ],
+                            [
+                                "chelfatar",
+                                "VERB",
+                                "fociallathar",
                                 null
                             ],
                             [
                                 "in",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "bonís",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "operibus",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -225643,9 +225673,15 @@
                         "glossText": "cenetarscarad",
                         "glossTokens": [
                             [
-                                "cenetarscarad",
-                                "<unknown>",
-                                "<unknown>",
+                                "cen",
+                                "ADP",
+                                "cen",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "etarscarad",
+                                "NOUN",
+                                "etarscarad",
                                 null
                             ]
                         ],
@@ -225669,21 +225705,27 @@
                         "glossText": "dothuidecht lat illei",
                         "glossTokens": [
                             [
-                                "dothuidecht",
-                                "<unknown>",
-                                "<unknown>",
+                                "do",
+                                "ADP",
+                                "do",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "thuidecht",
+                                "NOUN",
+                                "tuidecht",
                                 null
                             ],
                             [
                                 "lat",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "ADP",
+                                "la",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=2|PronType=Prs"
                             ],
                             [
                                 "illei",
-                                "<unknown>",
-                                "<unknown>",
+                                "ADV",
+                                "ille",
                                 null
                             ]
                         ],
@@ -225713,9 +225755,15 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "doprecept",
-                                "<unknown>",
-                                "<unknown>",
+                                "do",
+                                "ADP",
+                                "do",
+                                "AdpType=Prep|Definite=Ind"
+                            ],
+                            [
+                                "precept",
+                                "NOUN",
+                                "precept",
                                 null
                             ]
                         ],
@@ -225746,8 +225794,8 @@
                             ],
                             [
                                 "penbolcc",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "penbolcc",
                                 null
                             ],
                             [
@@ -225758,8 +225806,8 @@
                             ],
                             [
                                 "uestis",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
@@ -225770,8 +225818,8 @@
                             ],
                             [
                                 "tonica",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
@@ -225782,8 +225830,8 @@
                             ],
                             [
                                 "lacerna",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
@@ -225794,8 +225842,8 @@
                             ],
                             [
                                 "sái",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "saí",
                                 null
                             ],
                             [
@@ -225806,8 +225854,8 @@
                             ],
                             [
                                 "fúan",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "fúan",
                                 null
                             ]
                         ],
@@ -225837,33 +225885,57 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "istacir",
-                                "<unknown>",
-                                "<unknown>",
+                                "is",
+                                "AUX",
+                                "is",
+                                null
+                            ],
+                            [
+                                "tacir",
+                                "ADJ",
+                                "tacair",
                                 null
                             ],
                             [
                                 "deit",
-                                "<unknown>",
-                                "<unknown>",
+                                "ADP",
+                                "do",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=2|PronType=Prs"
+                            ],
+                            [
+                                "ni",
+                                "PART",
+                                "ní",
                                 null
                             ],
                             [
-                                "nitáirle",
-                                "<unknown>",
-                                "<unknown>",
+                                "táirle",
+                                "VERB",
+                                "doaidlea",
                                 null
                             ],
                             [
                                 "lat",
-                                "<unknown>",
-                                "<unknown>",
+                                "ADP",
+                                "la",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=2|PronType=Prs"
+                            ],
+                            [
+                                "imm",
+                                "PART",
+                                "imm",
                                 null
                             ],
                             [
-                                "immanimcab",
-                                "<unknown>",
-                                "<unknown>",
+                                "a",
+                                "PRON",
+                                "a_1",
+                                "Gender=Masc|Number=Sing|Person=3|PronClass=A|PronType=Prs"
+                            ],
+                            [
+                                "nimcab",
+                                "VERB",
+                                "immimgaib",
                                 null
                             ]
                         ],
@@ -225894,32 +225966,32 @@
                             ],
                             [
                                 "cert",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "cert",
                                 null
                             ],
                             [
                                 "qui",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "idula",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "ære",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "faciebat",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -225949,28 +226021,40 @@
                                 "Abbr=Yes"
                             ],
                             [
-                                "dorrigeni",
-                                "<unknown>",
-                                "<unknown>",
+                                "do",
+                                "PART",
+                                "do",
+                                null
+                            ],
+                            [
+                                "rrigeni",
+                                "VERB",
+                                "dogní",
                                 null
                             ],
                             [
                                 "mór",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "már",
                                 null
                             ],
                             [
                                 "nuilc",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "olc",
                                 null
                             ],
                             [
-                                "frimsa",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "frim",
+                                "ADP",
+                                "fri",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=1|PronType=Prs"
+                            ],
+                            [
+                                "sa",
+                                "PRON",
+                                "sa",
+                                "Number=Sing|Person=1|PronType=Emp"
                             ]
                         ],
                         "newGloss": null,
@@ -226000,8 +226084,8 @@
                             ],
                             [
                                 "mala",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ]
                         ],
@@ -226032,20 +226116,20 @@
                             ],
                             [
                                 "obtat",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "malafactoribus",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
                                 "male",
-                                "<unknown>",
-                                "<unknown>",
+                                "<Latin>",
+                                "",
                                 null
                             ],
                             [
@@ -226055,21 +226139,33 @@
                                 null
                             ],
                             [
-                                "niuccu",
-                                "<unknown>",
-                                "<unknown>",
+                                "ni",
+                                "AUX",
+                                "is",
+                                null
+                            ],
+                            [
+                                "uccu",
+                                "NOUN",
+                                "uccu",
                                 null
                             ],
                             [
                                 "act",
-                                "<unknown>",
-                                "<unknown>",
+                                "SCONJ",
+                                "acht",
                                 null
                             ],
                             [
-                                "isfáitsine",
-                                "<unknown>",
-                                "<unknown>",
+                                "is",
+                                "AUX",
+                                "is",
+                                null
+                            ],
+                            [
+                                "fáitsine",
+                                "NOUN",
+                                "fáitsine",
                                 null
                             ]
                         ],
@@ -226094,21 +226190,21 @@
                         "glossTokens": [
                             [
                                 "níp",
-                                "<unknown>",
-                                "<unknown>",
+                                "AUX",
+                                "is",
                                 null
                             ],
                             [
                                 "tarisse",
-                                "<unknown>",
-                                "<unknown>",
+                                "NOUN",
+                                "torisse",
                                 null
                             ],
                             [
                                 "lat",
-                                "<unknown>",
-                                "<unknown>",
-                                null
+                                "ADP",
+                                "la",
+                                "AdpType=Prep|Definite=Ind|Number=Sing|Person=2|PronType=Prs"
                             ]
                         ],
                         "newGloss": null,
