@@ -2317,7 +2317,7 @@
                         ],
                         "newNotes": "This gloss is written clearly in the centre of the column, above line 20, with both <em>as</em> and <em>ba</em> being easily visible. This usage of two forms of the copula in immediate succession is unusual, however, no markings are apparent in the manuscript which might indicate that this was unintentional, or that any attempt at erasure or correction was made. Footnote h in <em>Thesaurus Palaeohibernicus</em> suggests that this may represent a conflation of “as though he is God” and “as though he was not God”. Kavanagh, meanwhile, suggests reading either <em>amal bad dia</em>, ‘as though he were God’, or <em>amal as dia</em> (p. 69, 71, 583, 593).<br><br>Short of allowing the use of two forms of the copula in a row, only one reading can be selected for the purpose of applying lexical annotation to the gloss. The lack of any negative particle in the gloss as it appears in the manuscript makes the reading <em>amal ní bad dia</em>, as suggested by footnote h, seem less likely than either of Kavanagh’s readings. Choosing between either of Kavanagh’s readings is somewhat more arbitrary, as either is possible based on the context of the gloss, and each is equally supported by the text which appears in the manuscript. If, however, the presence of the two copula forms can be explained by the glossator beginning to write the somewhat formulaic <em>amal as …</em> before correcting to <em>amal bad …</em>, this would favour the reading <em>amal bad dia</em>. The new translation offered here, therefore, represents the reading <em>amal badia</em>, with assimilation of the final <em>d</em> of the copula into the initial letter of the following noun. In order for the annotated text here to remain as diplomatic as possible in its representation of what appears in the manuscript, the form <em>as</em> cannot be removed. Instead, both <em>as</em> and <em>ba</em> are part-of-speech tagged as forms of the copula, though the first occurring form, <em>as</em> is annotated as being a typo.",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "As though he were God."
+                        "newTrans": "i.e. as though he were God."
                     },
                     {
                         "tphPage": "500",
@@ -6994,7 +6994,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "Afterwards."
+                        "newTrans": "i.e. afterwards."
                     },
                     {
                         "tphPage": "504",
@@ -10206,7 +10206,7 @@
                         ],
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "According to debt."
+                        "newTrans": "i.e. according to debt."
                     },
                     {
                         "tphPage": "506",
@@ -13026,7 +13026,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "Impotent."
+                        "newTrans": "i.e. impotent."
                     },
                     {
                         "tphPage": "508",
@@ -13120,7 +13120,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "He has not hesitated."
+                        "newTrans": "i.e. he has not hesitated."
                     },
                     {
                         "tphPage": "508",
@@ -13158,7 +13158,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "From faithlessness."
+                        "newTrans": "i.e. from faithlessness."
                     }
                 ]
             },
@@ -13863,7 +13863,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "We pride ourselves."
+                        "newTrans": "i.e. we pride ourselves."
                     },
                     {
                         "tphPage": "509",
@@ -13907,7 +13907,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "For what then?"
+                        "newTrans": "i.e. for what then?"
                     },
                     {
                         "tphPage": "509",
@@ -14626,7 +14626,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "We glory."
+                        "newTrans": "i.e. we glory."
                     },
                     {
                         "tphPage": "509",
@@ -57936,7 +57936,7 @@
                         ],
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "and it (being) in Jeremiah, or in this book."
+                        "newTrans": "And it (being) in Jeremiah, or in this book."
                     }
                 ]
             },
@@ -76654,7 +76654,7 @@
                         ],
                         "newNotes": "This gloss, which appears in the manuscript above line 17, to the right of column c, is not <em>a prima manu</em>, as is suggested by footnote a in <em>Thesaurus Palaeohibernicus</em>. It is the work of hand two. It has been confused with a later gloss, Wb 10c15, by the editors of <em>Thesaurus Palaeohibernicus</em>, as noted by Ó Néill (p. 236). As such, this gloss may be translated, ‘is not?’ as suggested by Kavanagh (p. 170).",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "Is not?"
+                        "newTrans": "i.e. is not?"
                     },
                     {
                         "tphPage": "562",
@@ -112500,7 +112500,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "We are afflicted."
+                        "newTrans": "i.e. we are afflicted."
                     },
                     {
                         "tphPage": "592",
@@ -124876,7 +124876,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "We dare."
+                        "newTrans": "i.e. we dare."
                     },
                     {
                         "tphPage": "602",
@@ -141454,12 +141454,6 @@
                         "glossText": ".i. cenathe",
                         "glossTokens": [
                             [
-                                ".i.",
-                                "ADV",
-                                ".i.",
-                                "Abbr=Yes"
-                            ],
-                            [
                                 "cenathe",
                                 "ADJ",
                                 "cenathe",
@@ -153019,7 +153013,7 @@
                         ],
                         "newNotes": "Ó Néill translates, ‘spells’ (p. 240).",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "Spells."
+                        "newTrans": "i.e. spells."
                     },
                     {
                         "tphPage": "628",
@@ -155277,7 +155271,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "i.e. in Christ."
+                        "newTrans": "i.e. (in) Christ."
                     },
                     {
                         "tphPage": "631",
@@ -189043,7 +189037,7 @@
                         ],
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "of the Antichrist."
+                        "newTrans": "Of the Antichrist."
                     },
                     {
                         "tphPage": "663",
@@ -195022,7 +195016,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "Gratuitously."
+                        "newTrans": "i.e. gratuitously."
                     },
                     {
                         "tphPage": "667",
@@ -195498,7 +195492,7 @@
                         ],
                         "newNotes": "Kavanagh suggests the dative singular form is used with the copula as an adverb, meaning “restlessly” (p. 901), but in the context of the Latin, <em>audiuimus enim inter uos quosdam ambulare inquiete</em>. “for we have heard that there are some among you who who are walking disruptively”, the more literal translation “the unquiet” would seem to make more sense.",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "The unquiet."
+                        "newTrans": "i.e. the unquiet."
                     },
                     {
                         "tphPage": "668",
@@ -196664,7 +196658,7 @@
                         "footnotes": null,
                         "newNotes": "The literal translation of the Greek is “a leading up” but, in the context of scriptural exegesis, generally refers to a method of interpreting connections or allusions to the devine, heaven or the afterlife in writings. Kavanagh translates “a lifting up of the soul” (p. 74).",
                         "glossTrans": "i.e. <em>ἀναγωγή</em>.",
-                        "newTrans": "Anagogy."
+                        "newTrans": "i.e. anagogy."
                     },
                     {
                         "tphPage": "669",
@@ -204630,7 +204624,7 @@
                         "footnotes": null,
                         "newNotes": "Kavanagh translates “cousin german” (p. 211), i.e. “a first cousin”. This is accurate in the context of the text which is being glossed, i.e. <em>consubrinus Barnabae</em> “first cousin of Barnabas” (cf. also the Greek <em>ἀνεψιός Βαρνάβα</em>), however, the Irish word is not so specific. <em>Coibdelach</em> refers to a more general kind of familial relationship, meaning something like a kinsman or kinswoman. The gloss, therefore, should probably not be taken as a direct translation of the Latin, but rather as an explanation that the term <em>consubrinus</em> simply represents a kind of relation. Perhaps this suggests that the concept of, specifically, a first cousin was unfamiliar to the glossator.",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "a relation."
+                        "newTrans": "A relation."
                     },
                     {
                         "tphPage": "677",
@@ -220134,7 +220128,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "i.e. to God."
+                        "newTrans": "i.e. (to) God."
                     },
                     {
                         "tphPage": "692",
@@ -221397,7 +221391,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "(as) a worker."
+                        "newTrans": "i.e. (as) a worker."
                     },
                     {
                         "tphPage": "693",
@@ -226271,7 +226265,7 @@
                         ],
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "Pelagius: How much more he will resist yours!"
+                        "newTrans": "Pelagius: how much more he will resist yours!"
                     }
                 ]
             },
@@ -227348,7 +227342,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "I have left you."
+                        "newTrans": "i.e. I have left you."
                     },
                     {
                         "tphPage": "698",
@@ -230742,7 +230736,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "preach."
+                        "newTrans": "Preach."
                     },
                     {
                         "tphPage": "701",
@@ -235746,7 +235740,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "as in Isaiah, the sky will be rolled up like a scroll."
+                        "newTrans": "As in Isaiah, the sky will be rolled up like a scroll."
                     },
                     {
                         "tphPage": "705",
@@ -235772,7 +235766,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "the heavens."
+                        "newTrans": "The heavens."
                     },
                     {
                         "tphPage": "705",
@@ -236288,7 +236282,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": "the old law."
+                        "newTrans": "The old law."
                     },
                     {
                         "tphPage": "706",
@@ -236859,7 +236853,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "i.e. people in the faith."
                     },
                     {
                         "tphPage": "706",
@@ -239035,7 +239029,7 @@
                         "footnotes": null,
                         "newNotes": "This gloss translates, ‘while is said …’, and is intended as a translation of the Latin, <em>dum dicitur</em>.",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "While ... is said."
                     },
                     {
                         "tphPage": "708",
@@ -240710,7 +240704,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "The word."
                     },
                     {
                         "tphPage": "710",
@@ -240736,7 +240730,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "The word."
                     },
                     {
                         "tphPage": "710",
@@ -240792,7 +240786,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "In the soul, as the Lord knows the thoughts."
                     },
                     {
                         "tphPage": "710",
@@ -240824,7 +240818,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "In the spirit."
                     },
                     {
                         "tphPage": "710",
@@ -241559,7 +241553,7 @@
                         ],
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "He honoured."
                     },
                     {
                         "tphPage": "710",
@@ -241969,7 +241963,7 @@
                         "footnotes": null,
                         "newNotes": "This gloss is a direct translation of <em>imbicilles</em>, ‘weak’, as suggested by the lemma in <em>Thesaurus Palaeohibernicus</em>. In the manuscript the gloss appears directly above <em>mbicilles</em> (sic), in line 25, to the right of column c.",
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "Weak."
                     },
                     {
                         "tphPage": "711",
@@ -242341,7 +242335,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "(With) easy education."
                     },
                     {
                         "tphPage": "711",
@@ -242373,7 +242367,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "Of the New Testament."
                     },
                     {
                         "tphPage": "711",
@@ -242559,7 +242553,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "While we desire to instruct the mature."
                     },
                     {
                         "tphPage": "711",
@@ -242585,7 +242579,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "Passing by."
                     },
                     {
                         "tphPage": "711",
@@ -243401,7 +243395,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "Abraham."
                     },
                     {
                         "tphPage": "712",
@@ -243544,7 +243538,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "From sins and hardships."
                     },
                     {
                         "tphPage": "712",
@@ -243576,7 +243570,7 @@
                         "footnotes": null,
                         "newNotes": null,
                         "glossTrans": "No translation available in <em>Thesaurus Palaeohibernicus</em>.",
-                        "newTrans": null
+                        "newTrans": "Of heavenly glory."
                     },
                     {
                         "tphPage": "712",
